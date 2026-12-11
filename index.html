@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#17251f">
+<meta name="theme-color" content="#f1f8e9">
 <meta name="description" content="A nature-first camping escape in Khaniyara, Dharamshala, Himachal Pradesh. Stay close to the Dhauladhar mountains and Manuni Khad at Kharota Camping.">
 <title>Kharota Camping — A little closer to nature | Dharamshala</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +43,7 @@
 .enquiry-form>label,.form-row label,.enquiry-form legend{display:block;font-size:11px;font-weight:700;color:var(--forest);margin:0 0 8px}
 .enquiry-form input[type=text],.enquiry-form input[type=date],.enquiry-form input[type=number]{width:100%;height:48px;border:1px solid #202b2528;background:#fff;padding:0 13px;color:var(--ink);font:13px var(--sans);border-radius:0;outline:none;margin-bottom:20px}
 .enquiry-form input:focus{border-color:#8c9a84;box-shadow:0 0 0 3px #a9b7a02b}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .enquiry-form fieldset{border:0;padding:0;margin:0 0 24px}
 .enquiry-form legend{margin-bottom:12px}
 .choice{display:flex;align-items:center;gap:10px;font-size:12px;color:#59645b;margin:10px 0;cursor:pointer}
@@ -172,6 +172,51 @@ body{background:#f2f0e8}
 @media(prefers-reduced-motion:reduce){
  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
 }
+
+/* Bright, welcoming Kharota palette */
+:root{--forest:#315c48;--cream:#f4f8ed;--paper:#fffdf7;--gold:#f4c95d;--ink:#243b32;--muted:#687b70}
+body{background:#fffdf7;color:#243b32}
+.site-header{background:linear-gradient(180deg,rgba(31,64,49,.46),transparent)}
+.site-header.scrolled{background:rgba(250,253,244,.94);box-shadow:0 8px 30px #294b3820;border-bottom:1px solid #dce9d9}
+.site-header.scrolled .brand,.site-header.scrolled .nav-links a,.site-header.scrolled .menu-toggle{color:#294b3a}
+.site-header.scrolled .brand-mark{color:#315c48;border-color:#8eae8d;box-shadow:none}
+.site-header.scrolled .nav-links .nav-cta{color:#315c48;border-color:#9bb99a}
+.nav-links .nav-cta{border-radius:30px}
+@media(max-width:640px){.nav-links{background:rgba(250,253,244,.98)}.nav-links a{color:#294b3a}.nav-links .nav-cta{color:#294b3a;border-color:#9bb99a}}
+.hero{background:#8fc8c1}
+.hero:before{background:linear-gradient(90deg,rgba(18,48,43,.55),rgba(18,48,43,.20) 58%,rgba(18,48,43,.04)),linear-gradient(0deg,rgba(18,48,43,.36),transparent 65%),url('assets/mountain-riverside-view.jpeg') center 53%/cover;filter:saturate(1.12) brightness(1.06)}
+.hero:after{background:radial-gradient(ellipse at 77% 35%,#fff2b94d,transparent 38%),linear-gradient(110deg,transparent 45%,#d9fff02b 100%)}
+.hero .eyebrow{color:#fff2c8}.hero h1 em{color:#ffe18a}.hero-copy{color:#fffef1}
+.button{background:linear-gradient(135deg,#ffe18a,#f5bd45);color:#294b3a;border-color:#ffe9a9;box-shadow:0 10px 25px #315c4826}
+.button:hover{background:#ffdf83;box-shadow:0 15px 30px #315c4830}
+.section-tag{color:#57866a}.section-title{color:#294b3a}
+.section{background-color:#fffdf7}
+.stay-section{background:linear-gradient(135deg,#f1f8e9,#e4f1e3)}
+.stay-card{background:linear-gradient(145deg,#e0f0dc,#cce5d2);color:#294b3a;box-shadow:0 20px 50px #315c4818}
+.stay-card .section-tag{color:#57866a}.stay-card h3{color:#294b3a}.stay-card p{color:#526e5d}
+.stay-card:after{border-color:#4c805326;box-shadow:0 0 0 28px #4c805310,0 0 0 58px #4c80530a}
+.amenities{border-top-color:#315c4828}.amenity{color:#315c48}.amenity:before{color:#d9a92f}
+.fact{background:#fffefa;box-shadow:0 10px 30px #315c4810}.fact strong{color:#315c48}
+.experiences{background:radial-gradient(ellipse at 85% 15%,#d9f0e8 0,#c5e4dc 42%,#e9f4e9 100%);color:#294b3a}
+.experiences .section-title{color:#294b3a}.experiences .section-tag{color:#57866a}.experiences .section-copy{color:#5d7669}
+.experiences:after{border-color:#4d86601c;box-shadow:0 0 0 50px #4d86600b,0 0 0 100px #4d866008}
+.experience{background:linear-gradient(145deg,#ffffffd9,#f8fff3c9);border:1px solid #ffffff!important;box-shadow:0 12px 28px #315c4810;backdrop-filter:blur(8px)}
+.experience:hover{background:#fff;box-shadow:0 22px 35px #315c4820}.experience-num{color:#c18b25}.experience h3{color:#315c48}.experience p{color:#61776a}
+.activity-row strong{color:#4d795b}.activity-row span{border-color:#83aa8a;color:#42634e;background:#ffffff75}
+.gallery-section{background:#fffdf7}.gallery-item{background:#e8f1e6}
+.location-band{background:linear-gradient(135deg,#e7f4e6,#d8eee9)}.location-image{filter:saturate(1.08)}
+.map-image-label{background:#fdfef0e8;color:#315c48}
+.contact-section{background-image:linear-gradient(100deg,rgba(237,248,229,.90),rgba(221,241,231,.78)),url('assets/camp-veranda.jpeg');color:#294b3a}
+.contact-section .section-tag{color:#57866a}.contact-section h2{color:#294b3a}.contact-section p{color:#526e5d}
+.contact-section:before{border-color:#ffffffb0}.contact-actions .button.secondary{background:#ffffffa8;color:#315c48;border-color:#91b89a}
+.enquiry-section{background:linear-gradient(135deg,#edf7e8,#e0f0e9)}
+.enquiry-form{background:linear-gradient(145deg,#fffefa,#f8fff4);border:1px solid #d8e9d8;box-shadow:0 24px 55px #315c4815}
+.enquiry-form>label,.form-row label,.enquiry-form legend{color:#315c48}
+.enquiry-form input:not([type=radio]){border-color:#d3e2d2;background:#fff}
+.enquiry-form input:focus{outline:2px solid #a8d0a855;border-color:#75a982}
+.form-heading{border-bottom-color:#dcebdc}.form-heading strong{color:#315c48}
+.footer{background:#315c48;color:#eff8e9}.whatsapp-float{background:#20a765}
+
 </style>
 
 </head>
@@ -223,12 +268,18 @@ body{background:#f2f0e8}
    <input id="guestName" name="name" type="text" placeholder="Enter your full name" autocomplete="name" required>
    <div class="form-row">
     <div><label for="arrivalDate">Check-in date</label><input id="arrivalDate" name="date" type="date" required></div>
+    <div><label for="departureDate">Check-out date</label><input id="departureDate" name="checkout" type="date" required></div>
     <div><label for="guestCount">Number of guests</label><input id="guestCount" name="guests" type="number" min="1" max="50" placeholder="e.g. 4" required></div>
    </div>
    <fieldset>
     <legend>Would you like breakfast included?</legend>
     <label class="choice"><input type="radio" name="breakfast" value="Yes, breakfast included" required><span>Yes, include breakfast</span></label>
     <label class="choice"><input type="radio" name="breakfast" value="No, breakfast not required"><span>No, breakfast not required</span></label>
+   </fieldset>
+   <fieldset>
+    <legend>Would you like to add a barbecue?</legend>
+    <label class="choice"><input type="radio" name="barbecue" value="Yes, interested in barbecue" required><span>Yes, interested in barbecue</span></label>
+    <label class="choice"><input type="radio" name="barbecue" value="No barbecue required"><span>No, barbecue not required</span></label>
    </fieldset>
    <button class="button enquiry-submit" type="submit">Send enquiry on WhatsApp <span>↗</span></button>
    <p class="form-disclaimer">Your WhatsApp app will open with the enquiry message ready to send.</p>
@@ -260,10 +311,21 @@ lightbox.addEventListener('click',e=>{if(e.target===lightbox)closePhoto();});
 document.addEventListener('keydown',e=>{if(!lightbox.classList.contains('open'))return;if(e.key==='Escape')closePhoto();if(e.key==='ArrowLeft')showPhoto(active-1);if(e.key==='ArrowRight')showPhoto(active+1);});
 
 const arrivalDate=document.getElementById('arrivalDate');
-if(arrivalDate){
+const departureDate=document.getElementById('departureDate');
+if(arrivalDate && departureDate){
  const today=new Date();
  const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
  arrivalDate.min=localToday;
+ departureDate.min=localToday;
+ arrivalDate.addEventListener('change',()=>{
+  if(arrivalDate.value){
+   const nextDay=new Date(arrivalDate.value+'T00:00:00');
+   nextDay.setDate(nextDay.getDate()+1);
+   const minCheckout=new Date(nextDay.getTime()-nextDay.getTimezoneOffset()*60000).toISOString().slice(0,10);
+   departureDate.min=minCheckout;
+   if(!departureDate.value || departureDate.value<minCheckout) departureDate.value=minCheckout;
+  }
+ });
 }
 const enquiryForm=document.getElementById('enquiryForm');
 if(enquiryForm){
@@ -271,22 +333,26 @@ if(enquiryForm){
   event.preventDefault();
   const name=document.getElementById('guestName').value.trim();
   const date=document.getElementById('arrivalDate').value;
+  const checkout=document.getElementById('departureDate').value;
   const guests=document.getElementById('guestCount').value;
   const breakfast=enquiryForm.querySelector('input[name="breakfast"]:checked')?.value;
+  const barbecue=enquiryForm.querySelector('input[name="barbecue"]:checked')?.value;
   const error=document.getElementById('formError');
-  if(!name||!date||!guests||!breakfast){error.textContent='Please complete all fields before sending.';return;}
-  const selectedDate=new Date(date+'T00:00:00');
-  const readableDate=selectedDate.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+  if(!name||!date||!checkout||!guests||!breakfast||!barbecue){error.textContent='Please complete all fields before sending.';return;}
+  if(checkout<=date){error.textContent='Check-out date must be after check-in date.';return;}
+  const formatDate=value=>new Date(value+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
   const message=[
    'Hello Kharota Camping! I would like to enquire about a stay.',
    '',
    'Name: '+name,
-   'Check-in date: '+readableDate,
+   'Check-in date: '+formatDate(date),
+   'Check-out date: '+formatDate(checkout),
    'Number of guests: '+guests,
    'Breakfast: '+breakfast,
+   'Barbecue: '+barbecue,
    '',
    'Please share availability and pricing. Thank you!'
-  ].join('\\n');
+  ].join('\n');
   const whatsappUrl='https://wa.me/919994667267?text='+encodeURIComponent(message);
   window.open(whatsappUrl,'_blank','noopener');
  });
